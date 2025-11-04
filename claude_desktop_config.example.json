@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "leneda-energy": {
+      "command": "python3",
+      "args": [
+        "/Users/marcdurbach/claudefiles/leneda-mcp-server/server.py"
+      ],
+      "env": {
+        "LENEDA_API_KEY": "your-api-key-here",
+        "LENEDA_ENERGY_ID": "your-energy-id-here",
+        "LENEDA_DEFAULT_METERING_POINT": "your-metering-point-here"
+      }
+    }
+  }
+}

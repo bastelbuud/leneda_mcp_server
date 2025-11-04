@@ -1,0 +1,87 @@
+╔═══════════════════════════════════════════════════════════════╗
+║         LENEDA MCP SERVER - SETUP SUMMARY                     ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📁 Location: ~/claudefiles/leneda-mcp-server/
+
+✅ Files Created:
+   • server.py - Main MCP server (both API endpoints)
+   • requirements.txt - Dependencies (mcp, httpx)
+   • test_server.py - Test script
+   • .env.example - Credentials template
+   • README.md - Complete documentation
+   • QUICKSTART.md - Fast setup guide
+   • claude_desktop_config.example.json - Config template
+
+═══════════════════════════════════════════════════════════════
+
+🚀 QUICK SETUP (5 steps):
+
+1️⃣  Install dependencies:
+   cd ~/claudefiles/leneda-mcp-server
+   pip3 install -r requirements.txt
+
+2️⃣  Configure credentials:
+   cp .env.example .env
+   nano .env
+   (Add your LENEDA_API_KEY, LENEDA_ENERGY_ID, LENEDA_DEFAULT_METERING_POINT)
+
+3️⃣  Test it works:
+   python3 test_server.py
+
+4️⃣  Add to Claude Desktop:
+   Edit: ~/Library/Application Support/Claude/claude_desktop_config.json
+   Copy from: claude_desktop_config.example.json
+   Replace placeholders with your actual credentials
+
+5️⃣  Restart Claude Desktop
+
+═══════════════════════════════════════════════════════════════
+
+💬 EXAMPLE QUERIES:
+
+Once configured, ask Claude:
+• "What was my total energy consumption in January 2025?"
+• "Show me my average daily power production last week"
+• "What was my peak power export yesterday?"
+• "Compare my consumption between January and February"
+
+═══════════════════════════════════════════════════════════════
+
+🔧 FEATURES:
+
+✓ Detailed time-series (15-minute intervals)
+✓ Aggregated data (totals, averages, peaks)
+✓ Friendly OBIS names (active_power_export vs 1-1:2.29.0)
+✓ Multiple aggregation levels (Hour/Day/Month/Year/Infinite)
+✓ Transformation modes (Accumulation/Average/Maximum/Minimum)
+✓ Automatic statistics calculation
+
+═══════════════════════════════════════════════════════════════
+
+📚 DOCUMENTATION:
+
+• QUICKSTART.md - Fast 5-step setup
+• README.md - Complete guide with examples
+• Check ~/.env.example for credential format
+
+═══════════════════════════════════════════════════════════════
+
+🐛 TROUBLESHOOTING:
+
+Run tests:
+  python3 test_server.py
+
+Check logs:
+  ~/Library/Logs/Claude/mcp*.log
+
+Common issues:
+  - JSON syntax error → Validate config file
+  - Credentials invalid → Check API key/Energy ID
+  - No data → Verify date ranges in Leneda portal
+
+═══════════════════════════════════════════════════════════════
+
+        🎉 Ready to use! Add your credentials and go! 🎉
+
+═══════════════════════════════════════════════════════════════
